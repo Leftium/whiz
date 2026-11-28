@@ -1,11 +1,11 @@
 {
 	"provider": "duckduckgo",
 	"generatorVersion": 5,
-	"dedupedCount": 1867,
+	"dedupedCount": 1868,
 	"sources": [
 		{
 			"url": "https://duckduckgo.com/bang.js",
-			"hash": "09d5946124f3342cf07c7facdee31368f7d76a2a0653194d7a4b24d6c6bcaf15"
+			"hash": "6eaf8b01ac2ae1eb6e3dbdc82df6a93ccd1c6e14bc57c0e7091ee4891ad12bc2"
 		}
 	],
 	"items": [
@@ -76,9 +76,9 @@
 		},
 		{
 			"popularity": 45713,
-			"name": "Google Image",
-			"code": ["!gi", "!googleimages", "!gimg", "!gim", "!gimages", "!googleimg"],
-			"tags": ["Online Services/Google", "Research/Reference"],
+			"name": "Google Images",
+			"code": ["!gi"],
+			"tags": ["Online Services/Google"],
 			"urls": {
 				"s": "https://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
 			}
@@ -95,8 +95,8 @@
 		{
 			"popularity": 34549,
 			"name": "Google Maps",
-			"code": ["!maps"],
-			"tags": ["Online Services/Maps"],
+			"code": ["!gmap", "!maps", "!googlemaps", "!googlemap"],
+			"tags": ["Online Services/Google", "Online Services/Maps"],
 			"urls": {
 				"s": "https://google.com/maps?q=%s"
 			}
@@ -104,7 +104,7 @@
 		{
 			"popularity": 29363,
 			"name": "Google Maps",
-			"code": ["!m", "!googlemaps", "!gmaps", "!map", "!gmap", "!googlemap"],
+			"code": ["!m", "!gmaps", "!map"],
 			"tags": ["Online Services/Google", "Online Services/Maps"],
 			"urls": {
 				"s": "http://maps.google.com/maps?q=%s"
@@ -193,7 +193,7 @@
 			"code": ["!wikt", "!wiktionary", "!wikten"],
 			"tags": ["Research/Reference (words)"],
 			"urls": {
-				"s": "http://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
+				"s": "https://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
 			}
 		},
 		{
@@ -342,7 +342,7 @@
 			"code": ["!history"],
 			"tags": ["Research/Learning"],
 			"urls": {
-				"s": "http://www.history.com/search?search-field=%s&x=0&y=0"
+				"s": "https://www.history.com/search?search-field=%s&x=0&y=0"
 			}
 		},
 		{
@@ -430,7 +430,7 @@
 			"code": ["!naver"],
 			"tags": ["Online Services/Search"],
 			"urls": {
-				"s": "http://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
+				"s": "https://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
 			}
 		},
 		{
@@ -484,7 +484,7 @@
 			"code": ["!au", "!aur"],
 			"tags": ["Tech/Downloads (software)", "Tech/Sysadmin (Arch)"],
 			"urls": {
-				"s": "https://aur.archlinux.org/packages/?K=%s"
+				"s": "https://aur.archlinux.org/packages?K=%s"
 			}
 		},
 		{
@@ -570,7 +570,7 @@
 				"Research/Reference (words)"
 			],
 			"urls": {
-				"s": "http://www.thefreedictionary.com/%s"
+				"s": "https://www.thefreedictionary.com/%s"
 			}
 		},
 		{
@@ -597,7 +597,7 @@
 			"code": ["!twitch", "!twitchc"],
 			"tags": ["Entertainment/Games (general)"],
 			"urls": {
-				"s": "https://twitch.tv/%s"
+				"s": "https://www.twitch.tv/%s"
 			}
 		},
 		{
@@ -655,7 +655,7 @@
 			"code": ["!rt", "!rottentomatoes", "!rottentomato"],
 			"tags": ["Entertainment/Movies", "Multimedia/Movies", "Multimedia/Video"],
 			"urls": {
-				"s": "https://www.rottentomatoes.com/search/?search=%s"
+				"s": "https://www.rottentomatoes.com/search?search=%s"
 			}
 		},
 		{
@@ -679,7 +679,7 @@
 		{
 			"popularity": 2255,
 			"name": "Goodreads",
-			"code": ["!gr"],
+			"code": ["!gr", "!goodreads"],
 			"tags": ["Multimedia/Books"],
 			"urls": {
 				"s": "https://www.goodreads.com/search?q=%s"
@@ -754,7 +754,7 @@
 			"code": ["!gv"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "https://www.google.com/search?tbm=vid&q=%s"
+				"s": "https://www.google.com/search?q=%s&udm=7"
 			}
 		},
 		{
@@ -821,7 +821,7 @@
 				"Research/Reference (words)"
 			],
 			"urls": {
-				"s": "http://thesaurus.com/browse/%s"
+				"s": "https://www.thesaurus.com/browse/%s"
 			}
 		},
 		{
@@ -830,7 +830,7 @@
 			"code": ["!gtw"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.com.tw/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.com.tw/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -974,7 +974,7 @@
 			"code": ["!ga"],
 			"tags": ["Online Services/Search (non-US)"],
 			"urls": {
-				"s": "http://www.google.com.au/search?q=%s"
+				"s": "https://www.google.com.au/search?q=%s"
 			}
 		},
 		{
@@ -992,7 +992,7 @@
 			"code": ["!github"],
 			"tags": ["Tech/Downloads (code)"],
 			"urls": {
-				"s": "http://github.com/search?q=%s&type=Everything&repo=&langOverride=&start_value=1"
+				"s": "https://github.com/search?q=%s&type=Everything&repo=&langOverride=&start_value=1"
 			}
 		},
 		{
@@ -1091,7 +1091,7 @@
 			"code": ["!nico", "!niconico"],
 			"tags": ["Entertainment/Misc", "Multimedia/Video"],
 			"urls": {
-				"s": "http://www.nicovideo.jp/search/%s"
+				"s": "https://www.nicovideo.jp/search/%s"
 			}
 		},
 		{
@@ -1105,11 +1105,11 @@
 		},
 		{
 			"popularity": 1024,
-			"name": "ebay.co.uk",
-			"code": ["!euk", "!ebayuk", "!ebuk"],
+			"name": "Ebay UK",
+			"code": ["!euk", "!ebayuk", "!ebuk", "!e.uk"],
 			"tags": ["Shopping/Online (marketplace)"],
 			"urls": {
-				"s": "https://www.ebay.co.uk/sch/items/?_nkw=%s"
+				"s": "https://www.ebay.co.uk/sch/i.html?_nkw=%s"
 			}
 		},
 		{
@@ -1163,7 +1163,7 @@
 			"code": ["!wes"],
 			"tags": ["Research/Academic"],
 			"urls": {
-				"s": "http://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+				"s": "https://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
 			}
 		},
 		{
@@ -1226,7 +1226,7 @@
 			"code": ["!gca"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.ca/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.ca/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -1244,7 +1244,7 @@
 			"code": ["!we"],
 			"tags": ["Research/Reference"],
 			"urls": {
-				"s": "http://en.wikipedia.org/wiki/%s"
+				"s": "https://en.wikipedia.org/wiki/%s"
 			}
 		},
 		{
@@ -1271,7 +1271,7 @@
 			"code": ["!f", "!flickr"],
 			"tags": ["Multimedia/Images", "Online Services/Search"],
 			"urls": {
-				"s": "http://flickr.com/search/?q=%s"
+				"s": "https://www.flickr.com/search/?q=%s"
 			}
 		},
 		{
@@ -1289,7 +1289,7 @@
 			"code": ["!ghk"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.com.hk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.com.hk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -1311,15 +1311,6 @@
 			}
 		},
 		{
-			"popularity": 752,
-			"name": "GoodReads",
-			"code": ["!goodreads"],
-			"tags": ["Multimedia/Books"],
-			"urls": {
-				"s": "http://www.goodreads.com/search/search?search_type=books&search[query]=%s"
-			}
-		},
-		{
 			"popularity": 744,
 			"name": "tumblr",
 			"code": ["!tumblr"],
@@ -1331,8 +1322,8 @@
 		{
 			"popularity": 735,
 			"name": "Search all !bangs",
-			"code": ["!bang", "!bangs"],
-			"tags": ["Online Services/Search (DDG)", "Tech/Search (DDG)"],
+			"code": ["!bang"],
+			"tags": ["Tech/Search (DDG)"],
 			"urls": {
 				"s": "https://duckduckgo.com/bang?q=%s"
 			}
@@ -1344,6 +1335,15 @@
 			"tags": ["Research/Reference"],
 			"urls": {
 				"s": "https://en.wikipedia.org/w/index.php?search=%s&title=Special:Search"
+			}
+		},
+		{
+			"popularity": 729,
+			"name": "Google Image",
+			"code": ["!gim", "!gimg", "!googleimages", "!gimages", "!googleimg"],
+			"tags": ["Online Services/Google", "Research/Reference"],
+			"urls": {
+				"s": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
 			}
 		},
 		{
@@ -1388,7 +1388,7 @@
 			"code": ["!pac", "!archpkg", "!apkg"],
 			"tags": ["Tech/Sysadmin (Arch)"],
 			"urls": {
-				"s": "https://www.archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
+				"s": "https://archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
 			}
 		},
 		{
@@ -1459,6 +1459,15 @@
 			}
 		},
 		{
+			"popularity": 636,
+			"name": "Search all !bangs",
+			"code": ["!bangs"],
+			"tags": ["Online Services/Search (DDG)"],
+			"urls": {
+				"s": "https://duckduckgo.com/bangs?q=%s"
+			}
+		},
+		{
 			"popularity": 629,
 			"name": "Amazon.co.jp",
 			"code": ["!aj", "!amazonjp", "!ajp", "!amjp", "!ajl"],
@@ -1473,7 +1482,7 @@
 			"code": ["!wr", "!wren", "!wrn"],
 			"tags": ["Online Services/Tools", "Research/Learning"],
 			"urls": {
-				"s": "http://www.wordreference.com/definition/%s"
+				"s": "https://www.wordreference.com/definition/%s"
 			}
 		},
 		{
@@ -1491,7 +1500,7 @@
 			"code": ["!tenor"],
 			"tags": ["Multimedia/Images"],
 			"urls": {
-				"s": "https://tenor.com/search/%s"
+				"s": "https://tenor.com/search/%s-gifs"
 			}
 		},
 		{
@@ -1500,7 +1509,7 @@
 			"code": ["!greddit"],
 			"tags": ["Online Services/Search"],
 			"urls": {
-				"s": "https://google.com/search?q=site%3Areddit.com+%s"
+				"s": "https://www.google.com/search?q=site%3Areddit.com+%s"
 			}
 		},
 		{
@@ -1518,7 +1527,7 @@
 			"code": ["!pixiv"],
 			"tags": ["Multimedia/Images"],
 			"urls": {
-				"s": "http://www.pixiv.net/search.php?word=%s"
+				"s": "https://www.pixiv.net/tags/%s/artworks"
 			}
 		},
 		{
@@ -1559,7 +1568,7 @@
 			"code": ["!gbr"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.com.br/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.com.br/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -1604,7 +1613,7 @@
 			"code": ["!alp", "!pkg", "!pacman"],
 			"tags": ["Tech/Sysadmin (Arch)"],
 			"urls": {
-				"s": "https://www.archlinux.org/packages/?sort=&q=%s"
+				"s": "https://archlinux.org/packages/?sort=&q=%s"
 			}
 		},
 		{
@@ -1613,7 +1622,7 @@
 			"code": ["!wpl"],
 			"tags": ["Research/Academic"],
 			"urls": {
-				"s": "http://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+				"s": "https://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
 			}
 		},
 		{
@@ -1622,7 +1631,7 @@
 			"code": ["!gcl"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.cl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.cl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -1668,10 +1677,10 @@
 		{
 			"popularity": 520,
 			"name": "Docker Store",
-			"code": ["!dk", "!docker", "!dkstore"],
-			"tags": ["Tech/Sysadmin"],
+			"code": ["!dk", "!docker", "!dkstore", "!dhub"],
+			"tags": ["Tech/Downloads (apps)", "Tech/Sysadmin"],
 			"urls": {
-				"s": "https://store.docker.com/search?q=%s"
+				"s": "https://hub.docker.com/search?q=%s"
 			}
 		},
 		{
@@ -1689,7 +1698,7 @@
 			"code": ["!kym", "!knowyourmeme", "!meme"],
 			"tags": ["Research/Reference (fun)"],
 			"urls": {
-				"s": "http://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
+				"s": "https://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
 			}
 		},
 		{
@@ -1716,7 +1725,7 @@
 			"code": ["!discord"],
 			"tags": ["Online Services/Social"],
 			"urls": {
-				"s": "https://discordapp.com/invite/%s"
+				"s": "https://discord.com/invite/%s"
 			}
 		},
 		{
@@ -1794,7 +1803,7 @@
 			"code": ["!duden"],
 			"tags": ["Multimedia/Books"],
 			"urls": {
-				"s": "http://www.duden.de/suchen/dudenonline/%s"
+				"s": "https://www.duden.de/suchen/dudenonline/%s"
 			}
 		},
 		{
@@ -1831,10 +1840,15 @@
 		{
 			"popularity": 431,
 			"name": "alternativeTo",
-			"code": ["!alt", "!alternative"],
-			"tags": ["Online Services/Tools", "Tech/Downloads (software)"],
+			"code": ["!alt", "!alternativeto", "!alto", "!ato", "!altto"],
+			"tags": [
+				"Online Services/Search",
+				"Online Services/Tools",
+				"Tech/Domains",
+				"Tech/Downloads (software)"
+			],
 			"urls": {
-				"s": "http://alternativeto.net/SearchResult.aspx?search=%s"
+				"s": "https://alternativeto.net/browse/search/?q=%s"
 			}
 		},
 		{
@@ -2068,7 +2082,7 @@
 			"code": ["!gnl"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.nl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.nl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -2248,7 +2262,7 @@
 			"code": ["!gis"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "https://www.google.com/search?site=imghp&tbm=isch&q=%s"
+				"s": "https://www.google.com/search?site=imghp&q=%s&udm=2"
 			}
 		},
 		{
@@ -2329,7 +2343,7 @@
 			"code": ["!gau"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.com.au/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.com.au/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -2491,7 +2505,7 @@
 			"code": ["!gbe"],
 			"tags": ["Online Services/Google"],
 			"urls": {
-				"s": "http://www.google.be/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+				"s": "https://www.google.be/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
 			}
 		},
 		{
@@ -3017,7 +3031,7 @@
 			"code": ["!mc", "!metacritic"],
 			"tags": ["Entertainment/Misc", "Online Services/Search"],
 			"urls": {
-				"s": "http://www.metacritic.com/search/all/%s/results"
+				"s": "https://www.metacritic.com/search/all/%s/results"
 			}
 		},
 		{
@@ -3207,15 +3221,6 @@
 			"tags": ["Multimedia/Music"],
 			"urls": {
 				"s": "https://open.spotify.com/search/results/%s"
-			}
-		},
-		{
-			"popularity": 167,
-			"name": "alternativeTo",
-			"code": ["!ato", "!alternativeto", "!alto", "!altto"],
-			"tags": ["Online Services/Search", "Tech/Domains", "Tech/Downloads (software)"],
-			"urls": {
-				"s": "https://alternativeto.net/browse/search/?q=%s"
 			}
 		},
 		{
@@ -5789,6 +5794,15 @@
 			"tags": ["Online Services/Search (Private)"],
 			"urls": {
 				"s": "https://mail.yahoo.com/d/search/keyword=%s"
+			}
+		},
+		{
+			"popularity": 63,
+			"name": "AlternativeTo.net",
+			"code": ["!alternative"],
+			"tags": ["Tech/Downloads (software)"],
+			"urls": {
+				"s": "http://alternativeto.net/searchresult.aspx?search=%s"
 			}
 		},
 		{
@@ -12073,15 +12087,6 @@
 			"tags": ["Online Services/Tools"],
 			"urls": {
 				"s": "http://denl.dict.cc/?s=%s"
-			}
-		},
-		{
-			"popularity": 15,
-			"name": "Docker Hub",
-			"code": ["!dhub"],
-			"tags": ["Tech/Downloads (apps)"],
-			"urls": {
-				"s": "https://hub.docker.com/search/?q=%s"
 			}
 		},
 		{
